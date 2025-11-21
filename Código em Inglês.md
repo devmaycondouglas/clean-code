@@ -1,0 +1,3 @@
+### Códigos em Inglês
+
+Utilize o códigos em inglês, por conta que a maioria das linguagens de programação são baseadas no inglês e não mistrure português com inglês. Mesmo que seja um padrão do projeto determinado onde pastas/modelos do banco de dados/nome dos arquivos sejam criados em português e o código em si seja em inglês, não seria interessante fazer isso. E um dos pontos para deixar o seu código em inglês é que existem desenvolvedores com deficiência visual e utiliza leitores de telas para conseguirem enter o código, sendo assim os leitores de telas conseguem ler somente em um idioma então não misture os idiomas dentro do seu código.
